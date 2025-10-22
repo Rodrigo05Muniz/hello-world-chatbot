@@ -149,7 +149,7 @@ O sistema simula um atendimento de loja virtual via WhatsApp, oferecendo três c
 ### Clonar o Repositório
 
 ```bash
-git clone https://github.com/seu-usuario/hello-world-chatbot.git
+git clone https://github.com/Rodrigo05Muniz/hello-world-chatbot.git
 cd hello-world-chatbot
 ```
 
@@ -452,11 +452,10 @@ Distribuído sob a licença MIT. Veja `LICENSE` para mais informações.
 ## 📞 Contato
 
 **Projeto:** Hello World Chatbot  
-**Repositório:** [https://github.com/seu-usuario/hello-world-chatbot](https://github.com/seu-usuario/hello-world-chatbot)
+**Repositório:** [https://github.com/Rodrigo05Muniz/hello-world-chatbot](https://github.com/Rodrigo05Muniz/hello-world-chatbot)
 
 ### Desenvolvido por
-- Seu Nome - [@seu_twitter](https://twitter.com/seu_twitter)
-- Email: seu.email@example.com
+- Email: rodrigo05.muniz@gmail.com
 
 ---
 
